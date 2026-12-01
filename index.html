@@ -159,17 +159,16 @@ footer{border-color:rgba(213,173,104,.2);padding:34px 0}
 .modal-photo{position:relative;z-index:1;display:block;width:100%;height:100%;max-height:none;object-fit:contain;object-position:center center;margin:0 auto;padding:12px;filter:drop-shadow(0 12px 25px #0009)}
 @media(max-width:760px){.modal-image-stage{aspect-ratio:16/9;max-height:none}.modal-photo{padding:8px}}
 
-/* Responsive full-frame intro and hero background */
+/* Full-bleed responsive intro and hero background — no blurred side panels */
 .intro-screen{position:fixed;inset:0;isolation:isolate;overflow:hidden;background:#050607}
-.intro-screen:before{content:"";position:absolute;inset:-28px;z-index:-1;background:url('falcon-intro-background.jpg') center/cover no-repeat;filter:blur(22px) brightness(.34);transform:scale(1.08)}
-.intro-bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:contain;object-position:center center}
+.intro-screen:before{content:none}
+.intro-bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center center}
 .intro-inner{position:relative;z-index:1}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#070809}
-.hero:before{z-index:-1;background:linear-gradient(90deg,rgba(5,6,8,.78),rgba(5,6,8,.28)),linear-gradient(0deg,#08090b 0%,transparent 38%)}
-.hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:contain;object-position:center center}
+.hero:before{z-index:-1;background:linear-gradient(90deg,rgba(5,6,8,.68),rgba(5,6,8,.12)),linear-gradient(0deg,#08090b 0%,transparent 38%)}
+.hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center center}
 @media(max-width:760px){
- .intro-bg,.hero-bg{object-fit:contain;object-position:center center}
- .intro-screen:before{filter:blur(18px) brightness(.3)}
+ .intro-bg,.hero-bg{object-fit:cover;object-position:center center}
  .hero{min-height:650px;height:88svh}
 }
 </style></head><body><div class="intro-screen" aria-hidden="true"><img class="intro-bg" src="falcon-intro-background.jpg" alt=""><div class="intro-inner"><img class="intro-logo" src="falcon-logo-transparent.webp" alt=""></div></div>
