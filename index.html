@@ -153,11 +153,13 @@ footer{border-color:rgba(213,173,104,.2);padding:34px 0}
 @media(max-width:760px){.pdr-team-card-featured{width:min(100%,420px);margin:0 auto 30px;display:block}.pdr-team-card-featured .pdr-team-photo{width:100%;height:auto;min-height:0;aspect-ratio:1/1;object-fit:cover;object-position:center center}.pdr-team-card-featured .pdr-team-info{display:block;padding:22px 16px;border-left:0;border-top:1px solid rgba(213,173,104,.2)}.pdr-team-dept{font-size:16px;letter-spacing:3px;margin-bottom:22px}.pdr-team-grid{grid-template-columns:1fr;gap:18px;max-width:420px;margin:28px auto 0}.pdr-team-card{display:grid;grid-template-columns:42% 1fr;align-items:stretch}.pdr-team-photo{height:100%;min-height:155px;aspect-ratio:auto}.pdr-team-info{display:flex;flex-direction:column;justify-content:center;padding:16px 12px;border-top:0;border-left:1px solid rgba(213,173,104,.2)}.pdr-team-info h3{font-size:25px}}
 @media(min-width:761px) and (max-width:1000px){.pdr-team-grid{gap:14px}.pdr-team-info{padding:17px 10px}}
 
-/* Marketing team cards without photos yet */
+/* Marketing team cards: consistent card sizing and clear spacing before Sales */
 .marketing-photo-placeholder{width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 38%,rgba(213,173,104,.18),transparent 48%),linear-gradient(145deg,#171b1e,#080a0c);border-bottom:1px solid rgba(213,173,104,.25);color:rgba(213,173,104,.75);font-size:11px;font-weight:800;letter-spacing:2px}
-.marketing-team-grid{display:grid;grid-template-columns:minmax(0,460px);justify-content:center;margin:0 auto}
-.marketing-team-grid .marketing-team-card{width:100%}
-@media(max-width:760px){.marketing-team-grid{grid-template-columns:minmax(0,420px);width:100%;margin:0 auto}.marketing-team-grid .marketing-team-card{display:block}.marketing-team-grid .marketing-photo-placeholder{aspect-ratio:1/1}.marketing-team-card.pdr-team-card-featured{display:block}.marketing-team-card.pdr-team-card-featured .marketing-photo-placeholder{aspect-ratio:1/1}}
+.marketing-team-card{width:min(100%,460px)!important;margin-left:auto!important;margin-right:auto!important}
+.marketing-team-card .marketing-photo-placeholder{aspect-ratio:1/1!important}
+.marketing-team-grid{display:grid;grid-template-columns:minmax(0,460px);justify-content:center;width:100%;margin:0 auto 88px!important}
+.marketing-team-grid .marketing-team-card{width:100%!important;margin:0 auto!important}
+@media(max-width:760px){.marketing-team-grid{grid-template-columns:minmax(0,420px);width:100%;margin:0 auto 72px!important}.marketing-team-grid .marketing-team-card{display:block;width:100%!important}.marketing-team-grid .marketing-photo-placeholder{aspect-ratio:1/1!important}.marketing-team-card.pdr-team-card-featured{display:block;width:min(100%,420px)!important}.marketing-team-card.pdr-team-card-featured .marketing-photo-placeholder{aspect-ratio:1/1!important}}
 /* Workshop showreel */
 .showreel{background:radial-gradient(ellipse at 80% 20%,rgba(213,173,104,.12),transparent 42%),#0b0d0f;border-top:1px solid rgba(213,173,104,.18);border-bottom:1px solid rgba(213,173,104,.18)}
 .showreel-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
